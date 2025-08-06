@@ -1,0 +1,20 @@
+ .demo{
+    font-size: larger;
+    color: bisque;
+    border: 10px;
+    background-color: black;
+    margin: 10%;
+    padding: 100px;
+    
+}
+ .jay{
+    font-size: larger;
+    color: bisque;
+    border: 100px;
+    background-color: black;
+    margin: 10%;
+    padding-right: 10px;
+    position: relative;
+    
+    
+}
